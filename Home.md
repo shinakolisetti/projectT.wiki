@@ -6,3 +6,6 @@ http://jsfiddle.net/PN2a8/
 
 http://www.w3schools.com/jquery/jquery_hide_show.asp
 
+> Media queries 
+
+https://www.emailonacid.com/blog/article/email-development/emailology_media_queries_demystified_min-width_and_max-width
