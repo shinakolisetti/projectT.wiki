@@ -13,3 +13,5 @@ https://www.emailonacid.com/blog/article/email-development/emailology_media_quer
 >Google Fonts
 
 https://developers.google.com/fonts/docs/getting_started?hl=en#Quick_Start
+
+https://www.google.com/fonts
