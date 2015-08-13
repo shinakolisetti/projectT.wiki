@@ -15,3 +15,7 @@ https://www.emailonacid.com/blog/article/email-development/emailology_media_quer
 https://developers.google.com/fonts/docs/getting_started?hl=en#Quick_Start
 
 https://www.google.com/fonts
+
+>Calendar ideas
+
+http://tympanus.net/codrops/2012/11/27/calendario-a-flexible-calendar-plugin/
