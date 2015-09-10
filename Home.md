@@ -40,6 +40,8 @@ http://www.onextrapixel.com/2013/05/09/creating-a-3d-interactive-gallery-with-cs
 
 http://www.smashingmagazine.com/2011/06/five-useful-interactive-css-jquery-techniques-deconstruted/
 
+http://bootsnipp.com/snippets/featured/modal-login-with-jquery-effects
+
 http://www.w3schools.com/bootstrap/bootstrap_modal.asp
 
 https://medium.com/@chrisnager/center-and-crop-images-with-a-single-line-of-css-ad140d5b4a87
